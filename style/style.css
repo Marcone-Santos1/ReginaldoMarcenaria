@@ -378,6 +378,48 @@ header.sticky #hamburger {
     font-size: .93rem;
 }
 
+/* -------------------------------------------------------- avaliacoes ---- */
+
+.avaliacoes {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 10px;
+    background: #101113;
+    padding: 3rem 1.5rem;
+}
+
+.avaliacaoList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.avaliacaoList li {
+    background: #17181b;
+    border-radius: 6px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .8rem;
+}
+
+.avaliacaoList blockquote {
+    color: #dcdcdc;
+    font-size: .95rem;
+}
+
+.avaliacaoAutor {
+    font-weight: 600;
+    color: #fff;
+}
+
+.avaliacaoAutor span {
+    color: #f5b301;
+    letter-spacing: 2px;
+    margin-left: .3rem;
+}
+
 /* ------------------------------------------------------------- areas ---- */
 
 .areaList {

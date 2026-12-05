@@ -91,6 +91,20 @@
         gtag('js', new Date());
         gtag('config', 'G-W5JEKJYY0L');
     </script>
+
+    <!-- Meta Pixel: preencha o ID (Gerenciador de Eventos da Meta) para ativar -->
+    <script>
+        window.META_PIXEL_ID = '';
+        if (window.META_PIXEL_ID) {
+            !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+            n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+            document,'script','https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', window.META_PIXEL_ID);
+            fbq('track', 'PageView');
+        }
+    </script>
 </head>
 <body>
 
@@ -351,6 +365,33 @@
     </ol>
 </section>
 
+<!-- AVALIACOES -->
+<section class="avaliacoes reveal" id="avaliacoes">
+    <h2 class="heading">Nota <span>5,0</span> no Google</h2>
+    <p class="sectionLead">São 33 avaliações de clientes, todas com 5 estrelas. Algumas delas:</p>
+    <ul class="avaliacaoList">
+        <li>
+            <blockquote>“Ele se prontificou a vir até nossa casa super rápido, conseguiu entender nossa proposta para os móveis. Escolheu materiais de muito boa qualidade e o resultado ficou incrível! Tudo com um encaixe excelente, muito bem acabado!”</blockquote>
+            <p class="avaliacaoAutor">Fernanda S. <span>★★★★★</span></p>
+        </li>
+        <li>
+            <blockquote>“Fizemos nosso armário de cozinha e ficou perfeito, do jeito que pedimos. É um profissional atencioso e correto, cumpriu o prazo, e o material de qualidade. O resultado ficou bem melhor que de lojas famosas.”</blockquote>
+            <p class="avaliacaoAutor">Pri S. <span>★★★★★</span></p>
+        </li>
+        <li>
+            <blockquote>“Fez alguns móveis planejados de qualidade e com boa estrutura, além da montagem e manutenção de móveis que eu comprei pronto. Tudo feito com muita atenção aos detalhes. Recomendo a todos!”</blockquote>
+            <p class="avaliacaoAutor">Aline L. <span>★★★★★</span></p>
+        </li>
+        <li>
+            <blockquote>“Estou mega feliz com a entrega do meu armário de cozinha! Além de uma pessoa super alto astral, é um profissional excelente!”</blockquote>
+            <p class="avaliacaoAutor">João C. <span>★★★★★</span></p>
+        </li>
+    </ul>
+    <div class="sectionCta">
+        <a class="btnGhost" data-google="avaliacoes" href="https://maps.google.com/?cid=10418648778635644049" target="_blank" rel="noopener">Ver todas as avaliações no Google</a>
+    </div>
+</section>
+
 <!-- AREAS ATENDIDAS -->
 <section class="areas reveal" id="areas">
     <h2 class="heading">Onde <span>atendemos</span></h2>
@@ -475,6 +516,10 @@
                 <a href="https://www.instagram.com/_rgm_marcenaria/" target="_blank"
                    rel="noopener">@_rgm_marcenaria</a>
             </li>
+            <li>
+                <a data-google="contatos" href="https://maps.google.com/?cid=10418648778635644049" target="_blank"
+                   rel="noopener">Avaliações no Google (5,0)</a>
+            </li>
         </ul>
     </div>
 </section>
@@ -506,7 +551,7 @@
             Parque Independência &ndash; São Paulo/SP<br>
             CEP 05878-110<br>
             Telefone: <a href="tel:+5511950249407">(11) 95024-9407</a><br>
-            Seg a Sex, 9h &agrave;s 18h
+            Seg a S&aacute;b, 8h &agrave;s 18h
         </address>
     </div>
 </footer>
@@ -580,8 +625,8 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
           "closes": "18:00"
         }
       ],
@@ -591,7 +636,7 @@
         { "@type": "City", "name": "Embu das Artes" }
       ],
       "knowsLanguage": "pt-BR",
-      "sameAs": ["https://www.instagram.com/_rgm_marcenaria"],
+      "sameAs": ["https://www.instagram.com/_rgm_marcenaria", "https://maps.google.com/?cid=10418648778635644049"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Móveis planejados sob medida",
