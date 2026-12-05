@@ -11,9 +11,15 @@
 
   /* ------------------------------------------------------------ helpers -- */
 
+  // Eventos padrao da Meta para cada evento do GA4 que importa para anuncios.
+  var META_EVENTS = { contato_whatsapp: "Contact", generate_lead: "Lead" };
+
   function track(name, params) {
     if (typeof window.gtag === "function") {
       window.gtag("event", name, params || {});
+    }
+    if (typeof window.fbq === "function" && META_EVENTS[name]) {
+      window.fbq("track", META_EVENTS[name], { content_name: (params && (params.origem || params.method)) || name });
     }
   }
 
@@ -100,6 +106,17 @@
     if (!link) return;
     track("contato_whatsapp", {
       origem: link.getAttribute("data-wa"),
+      transport_type: "beacon"
+    });
+  });
+
+  /* ------------------------------------------- cliques no Google ------- */
+
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest("[data-google]");
+    if (!link) return;
+    track("ver_avaliacoes_google", {
+      origem: link.getAttribute("data-google"),
       transport_type: "beacon"
     });
   });
